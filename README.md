@@ -31,11 +31,3 @@ src/
 └── main.tsx             # React entry point
 ```
 
-## Notes
-- Tailwind CSS v4 is enabled through `@tailwindcss/vite`; the design uses a small custom CSS layer for precise brand styling.
-- Framer Motion handles entrance/reveal motion. Reduced-motion preferences are respected.
-- React Router is configured with a home route and a 404 route. Homepage navigation uses section anchors because those destinations are sections, not separate pages.
-- The founder images are temporary Unsplash placeholders. Replace them with approved MALGU portraits before launch.
-- The product mockup is a CSS illustration placeholder. Replace it with real product screenshots when available.
-- The “try it” CTA is a placeholder anchor. There is no backend, authentication, WhatsApp connection, analytics or form submission yet.
-- The testimonials and 82% statistic are demo content carried over from the preview direction. Verify claims and obtain approval before publishing.
